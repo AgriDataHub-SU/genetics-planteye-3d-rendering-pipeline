@@ -1,0 +1,6 @@
+# scans and anything made from them
+*.ply
+*.html
+*.mp4
+*.png
+__pycache__/
